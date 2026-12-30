@@ -13,7 +13,7 @@ Aqui eu registro projetos de estudo que conectam engenharia, programação e dad
 
 ## Projeto em destaque
 
-- [Quantifica — Volumes Rodoviários](https://github.com/Frzini/quantifica-volumes-rodoviarios): calculadora didática em Excel do volume geométrico de camadas de pavimentação.
+- [Quantifica — Volumes Rodoviários](https://github.com/fernanda-souza-projetos/quantifica-volumes-rodoviarios): calculadora didática em Excel do volume geométrico de camadas de pavimentação.
 
 ## Contato
 
